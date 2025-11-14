@@ -57,6 +57,12 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        admin: {
+          accent: "hsl(var(--admin-accent))",
+        },
+        user: {
+          accent: "hsl(var(--user-accent))",
+        },
       },
       borderRadius: {
         lg: "var(--radius)",
